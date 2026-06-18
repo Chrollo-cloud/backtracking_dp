@@ -1,0 +1,53 @@
+===========================================
+ Experiment: Backtracking vs DP
+ 0/1 Knapsack - Pisinger Benchmark
+ Timeout: 30 seconds
+===========================================
+
+>>> EXPERIMENT 1: Backtracking vs DP
+
+--------------------------------------------
+Dataset: Small  n=15 (15 items) | Capacity: 10000
+  DP          : 740556 | 0.000961 seconds
+  Backtracking: 740556 | 0.028109 seconds
+
+--------------------------------------------
+Dataset: Medium n=20 (20 items) | Capacity: 10000
+  DP          : 1065078 | 0.000620 seconds
+  Backtracking: 1065078 | 0.404887 seconds
+
+--------------------------------------------
+Dataset: Large  n=25 (25 items) | Capacity: 10000
+  DP          : 1391438 | 0.000428 seconds
+  Backtracking: 1391438 | 12.876264 seconds
+
+--------------------------------------------
+Dataset: XLarge n=30 (30 items) | Capacity: 10000
+  DP          : 1662101 | 0.000505 seconds
+  Backtracking: TLE (>30s) | >30.000000 seconds
+
+>>> EXPERIMENT 2: DP Scalability
+
+--------------------------------------------
+Dataset: DP n=50 (50 items) | Capacity: 10000
+  DP          : 2489502 | 0.000848 seconds
+  Backtracking: SKIPPED (not feasible for n>30)
+
+--------------------------------------------
+Dataset: DP n=100 (100 items) | Capacity: 10000
+  DP          : 4896405 | 0.001708 seconds
+  Backtracking: SKIPPED (not feasible for n>30)
+
+--------------------------------------------
+Dataset: DP n=200 (200 items) | Capacity: 10000
+  DP          : 10036931 | 0.003854 seconds
+  Backtracking: SKIPPED (not feasible for n>30)
+
+--------------------------------------------
+Dataset: DP n=500 (500 items) | Capacity: 10000
+  DP          : 25190701 | 0.008746 seconds
+  Backtracking: SKIPPED (not feasible for n>30)
+
+===========================================
+ TLE = Time Limit Exceeded (>30s)
+===========================================
